@@ -1,0 +1,29 @@
+# Downloaded data and analysis results (see docs/data.md)
+data/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large files that should not be committed by accident
+*.tif
+*.tiff
+*.h5
+*.keras
+
+# Local test configs with paths on this computer
+configs/local/

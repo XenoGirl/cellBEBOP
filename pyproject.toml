@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cellBEBOP"
+version = "0.1.0"
+description = "Quantification of cell behaviours (divisions, basal stability, appearances and disappearances) in live-imaged tissue explants."
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy",
+    "pandas>=2.0",
+    "scipy",
+    "tifffile",
+    "matplotlib",
+    "tqdm",
+    "scikit-image",
+]
+
+[project.optional-dependencies]
+cnn = ["tensorflow", "scikit-learn", "h5py"]
+napari = ["napari[all]"]
+
+[project.scripts]
+cellbebop-track-events = "cellbebop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

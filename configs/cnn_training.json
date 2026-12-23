@@ -1,0 +1,77 @@
+{
+  "_documentation": {
+    "purpose": "Retrain the division CNN as in the paper from the downloaded images (BioImage Archive) and annotations (Zenodo). See docs/data.md.",
+    "paths": "Relative paths resolve against this file's folder (configs/). Use a new output_directory for each run.",
+    "published": "pretrained_model and test_patches point to the published model and test patches, for evaluating without retraining."
+  },
+  "datasets": {
+    "CTRL1-EXP1": {
+      "image_path": "../data/bia/datasets/CTRL1-EXP1/CTRL1-EXP1_image.tif",
+      "csv_paths": {
+        "cell_fragments": "../data/zenodo/cnn_annotations/CTRL1-EXP1_cell_fragments.csv",
+        "metaphase": "../data/zenodo/cnn_annotations/CTRL1-EXP1_metaphase.csv",
+        "daughter_cell": "../data/zenodo/cnn_annotations/CTRL1-EXP1_daughter_cell.csv",
+        "normal": "../data/zenodo/cnn_annotations/CTRL1-EXP1_normal.csv"
+      }
+    },
+    "MO1-EXP1": {
+      "image_path": "../data/bia/datasets/MO1-EXP1/MO1-EXP1_image.tif",
+      "csv_paths": {
+        "cell_fragments": "../data/zenodo/cnn_annotations/MO1-EXP1_cell_fragments.csv",
+        "metaphase": "../data/zenodo/cnn_annotations/MO1-EXP1_metaphase.csv",
+        "daughter_cell": "../data/zenodo/cnn_annotations/MO1-EXP1_daughter_cell.csv",
+        "normal": "../data/zenodo/cnn_annotations/MO1-EXP1_normal.csv"
+      }
+    },
+    "MO2-EXP1": {
+      "image_path": "../data/bia/datasets/MO2-EXP1/MO2-EXP1_image.tif",
+      "csv_paths": {
+        "cell_fragments": "../data/zenodo/cnn_annotations/MO2-EXP1_cell_fragments.csv",
+        "metaphase": "../data/zenodo/cnn_annotations/MO2-EXP1_metaphase.csv",
+        "daughter_cell": "../data/zenodo/cnn_annotations/MO2-EXP1_daughter_cell.csv",
+        "normal": "../data/zenodo/cnn_annotations/MO2-EXP1_normal.csv"
+      }
+    },
+    "CTRL1-EXP2": {
+      "image_path": "../data/bia/datasets/CTRL1-EXP2/CTRL1-EXP2_image.tif",
+      "csv_paths": {
+        "cell_fragments": "../data/zenodo/cnn_annotations/CTRL1-EXP2_cell_fragments.csv",
+        "metaphase": "../data/zenodo/cnn_annotations/CTRL1-EXP2_metaphase.csv",
+        "daughter_cell": "../data/zenodo/cnn_annotations/CTRL1-EXP2_daughter_cell.csv",
+        "normal": "../data/zenodo/cnn_annotations/CTRL1-EXP2_normal.csv"
+      }
+    }
+  },
+  "test_datasets": {
+    "CTRL2-EXP2": {
+      "image_path": "../data/bia/datasets/CTRL2-EXP2/CTRL2-EXP2_image.tif",
+      "csv_paths": {
+        "cell_fragments": "../data/zenodo/cnn_annotations/CTRL2-EXP2_cell_fragments.csv",
+        "metaphase": "../data/zenodo/cnn_annotations/CTRL2-EXP2_metaphase.csv",
+        "daughter_cell": "../data/zenodo/cnn_annotations/CTRL2-EXP2_daughter_cell.csv",
+        "normal": "../data/zenodo/cnn_annotations/CTRL2-EXP2_normal.csv"
+      }
+    }
+  },
+  "pretrained_model": "../data/zenodo/action_classifier.h5",
+  "test_patches": "../data/zenodo/cnn_test_patches.h5",
+  "patch_t": 5,
+  "patch_yx": 48,
+  "channels": 2,
+  "augmentation": {
+    "flip": true,
+    "noise_sigma": 0.1
+  },
+  "training": {
+    "random_seed": 42,
+    "validation_fraction": 0.2,
+    "learning_rate": 0.0001,
+    "epochs": 100,
+    "batch_size": 16,
+    "early_stopping_patience": 15,
+    "lr_patience": 5,
+    "lr_factor": 0.5,
+    "min_learning_rate": 1e-06
+  },
+  "output_directory": "../outputs/cnn_training/new_run"
+}

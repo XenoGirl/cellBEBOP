@@ -1,0 +1,226 @@
+{
+  "_documentation": {
+    "purpose": "Settings that reproduce the analyses in the paper, for data downloaded with scripts/download_data.py (see docs/data.md).",
+    "paths": "Relative paths resolve against this file's folder (configs/). Data are expected in ../data, results are written to ../outputs.",
+    "analysis_window": "Only the first max_hours (10 h = 600 frames) of every recording are reported. Frames are taken as 1 min apart; experiment 2 has one 245 s interval between frames 40 and 41, which is ignored.",
+    "probabilities": "Division-CNN thresholds as in the paper: events use probability >= 0.9 (cnn.event_confidence, gating); fragments are excluded at >= 0.8 in the division and track analyses and at > 0.8 in the stability analysis."
+  },
+  "datasets": {
+    "CTRL1-EXP1": {
+      "condition": "CTRL",
+      "image": "../data/bia/datasets/CTRL1-EXP1/CTRL1-EXP1_image.tif",
+      "segmentation": "../data/bia/datasets/CTRL1-EXP1/CTRL1-EXP1_nuclei_labels.tif",
+      "membrane_segmentation": "../data/bia/datasets/CTRL1-EXP1/CTRL1-EXP1_membrane_labels.tif",
+      "inference_csv": "../data/bia/datasets/CTRL1-EXP1/CTRL1-EXP1_cnn_predictions.csv",
+      "tracks_csv": "../data/bia/datasets/CTRL1-EXP1/CTRL1-EXP1_trackmate_spots.csv",
+      "xy_pixel_size_um": 0.5503341,
+      "ground_truth": {
+        "appearance_csv": "../data/bia/annotations/appearance_disappearance_ground_truth/CTRL1-EXP1_appearances.csv",
+        "disappearance_csv": "../data/bia/annotations/appearance_disappearance_ground_truth/CTRL1-EXP1_disappearances.csv"
+      }
+    },
+    "MO1-EXP1": {
+      "condition": "MO",
+      "image": "../data/bia/datasets/MO1-EXP1/MO1-EXP1_image.tif",
+      "segmentation": "../data/bia/datasets/MO1-EXP1/MO1-EXP1_nuclei_labels.tif",
+      "membrane_segmentation": "../data/bia/datasets/MO1-EXP1/MO1-EXP1_membrane_labels.tif",
+      "inference_csv": "../data/bia/datasets/MO1-EXP1/MO1-EXP1_cnn_predictions.csv",
+      "tracks_csv": "../data/bia/datasets/MO1-EXP1/MO1-EXP1_trackmate_spots.csv",
+      "xy_pixel_size_um": 0.5503341,
+      "ground_truth": {
+        "appearance_csv": "../data/bia/annotations/appearance_disappearance_ground_truth/MO1-EXP1_appearances.csv",
+        "disappearance_csv": "../data/bia/annotations/appearance_disappearance_ground_truth/MO1-EXP1_disappearances.csv"
+      }
+    },
+    "MO2-EXP1": {
+      "condition": "MO",
+      "image": "../data/bia/datasets/MO2-EXP1/MO2-EXP1_image.tif",
+      "segmentation": "../data/bia/datasets/MO2-EXP1/MO2-EXP1_nuclei_labels.tif",
+      "membrane_segmentation": "../data/bia/datasets/MO2-EXP1/MO2-EXP1_membrane_labels.tif",
+      "inference_csv": "../data/bia/datasets/MO2-EXP1/MO2-EXP1_cnn_predictions.csv",
+      "tracks_csv": "../data/bia/datasets/MO2-EXP1/MO2-EXP1_trackmate_spots.csv",
+      "xy_pixel_size_um": 0.5503341
+    },
+    "CTRL1-EXP2": {
+      "condition": "CTRL",
+      "image": "../data/bia/datasets/CTRL1-EXP2/CTRL1-EXP2_image.tif",
+      "segmentation": "../data/bia/datasets/CTRL1-EXP2/CTRL1-EXP2_nuclei_labels.tif",
+      "membrane_segmentation": "../data/bia/datasets/CTRL1-EXP2/CTRL1-EXP2_membrane_labels.tif",
+      "inference_csv": "../data/bia/datasets/CTRL1-EXP2/CTRL1-EXP2_cnn_predictions.csv",
+      "tracks_csv": "../data/bia/datasets/CTRL1-EXP2/CTRL1-EXP2_trackmate_spots.csv",
+      "xy_pixel_size_um": 0.5503341
+    },
+    "CTRL2-EXP2": {
+      "condition": "CTRL",
+      "image": "../data/bia/datasets/CTRL2-EXP2/CTRL2-EXP2_image.tif",
+      "segmentation": "../data/bia/datasets/CTRL2-EXP2/CTRL2-EXP2_nuclei_labels.tif",
+      "membrane_segmentation": "../data/bia/datasets/CTRL2-EXP2/CTRL2-EXP2_membrane_labels.tif",
+      "inference_csv": "../data/bia/datasets/CTRL2-EXP2/CTRL2-EXP2_cnn_predictions.csv",
+      "tracks_csv": "../data/bia/datasets/CTRL2-EXP2/CTRL2-EXP2_trackmate_spots.csv",
+      "xy_pixel_size_um": 0.5503341
+    },
+    "MO1-EXP2": {
+      "condition": "MO",
+      "image": "../data/bia/datasets/MO1-EXP2/MO1-EXP2_image.tif",
+      "segmentation": "../data/bia/datasets/MO1-EXP2/MO1-EXP2_nuclei_labels.tif",
+      "membrane_segmentation": "../data/bia/datasets/MO1-EXP2/MO1-EXP2_membrane_labels.tif",
+      "inference_csv": "../data/bia/datasets/MO1-EXP2/MO1-EXP2_cnn_predictions.csv",
+      "tracks_csv": "../data/bia/datasets/MO1-EXP2/MO1-EXP2_trackmate_spots.csv",
+      "xy_pixel_size_um": 0.5503341
+    }
+  },
+  "analysis_window": {
+    "max_hours": 10
+  },
+  "cnn": {
+    "model": "../data/zenodo/action_classifier.h5",
+    "image_axes": "TCYX",
+    "patch_t": 5,
+    "patch_yx": 48,
+    "batch_size": 16,
+    "event_confidence": 0.9
+  },
+  "division_analysis": {
+    "pair_radius_px": 35,
+    "pair_window": [
+      1,
+      5
+    ],
+    "metaphase_nms_radius_px": 20,
+    "daughter_nms_radius_px": 15,
+    "nms_frames": 5,
+    "daughter_count_radius_px": 40,
+    "daughter_count_window": [
+      1,
+      5
+    ]
+  },
+  "stability": {
+    "window_frames": 2,
+    "fragment_probability": 0.8,
+    "division_probability": 0.8,
+    "daughter_probability": 0.8,
+    "use_intensity_gating": false,
+    "intensity_percentiles": [
+      5,
+      95
+    ],
+    "area_per_density_um2": 10000
+  },
+  "columns": {
+    "track": "TRACK_ID",
+    "frame": "FRAME",
+    "x_um": "POSITION_X",
+    "y_um": "POSITION_Y",
+    "x_px": "POSITION_X_PX",
+    "y_px": "POSITION_Y_PX",
+    "area": "AREA",
+    "intensity": "MEAN_INTENSITY_CH2"
+  },
+  "inference_columns": {
+    "t": "T",
+    "y": "Y",
+    "x": "X",
+    "metaphase": "prob_metaphase",
+    "daughter": "prob_daughter_cell",
+    "fragment": "prob_cell_fragments"
+  },
+  "quantification": {
+    "min_track_length": 5,
+    "smoothing_window": 3,
+    "ratio_lag_frames": 5
+  },
+  "gating": {
+    "area_appearance": 1.4,
+    "area_disappearance": 0.75,
+    "intensity_appearance": 1.3,
+    "intensity_disappearance": 0.75,
+    "division_probability": 0.9,
+    "daughter_probability": 0.9,
+    "fragment_probability": 0.8
+  },
+  "classification": {
+    "appearance_track_start_window": 10,
+    "appearance_survival_window": 10,
+    "fluctuation_window": 10,
+    "disappearance_end_window": 10
+  },
+  "aggregation": {
+    "frames_per_hour": 60
+  },
+  "conditions": {
+    "order": [
+      "CTRL",
+      "MO"
+    ],
+    "colors": {
+      "CTRL": "#1f77b4",
+      "MO": "#d62728"
+    }
+  },
+  "histograms": {
+    "features": [
+      "AREA",
+      "MEAN_INTENSITY_CH2",
+      "area_ratio",
+      "intensity_ratio"
+    ],
+    "limits": {
+      "AREA": [
+        0,
+        600
+      ],
+      "MEAN_INTENSITY_CH2": [
+        0,
+        3000
+      ],
+      "area_ratio": [
+        0,
+        3
+      ],
+      "intensity_ratio": [
+        0,
+        2
+      ]
+    },
+    "bins": 200
+  },
+  "ground_truth": {
+    "match_window_frames": 10,
+    "frame_column": "axis-0",
+    "y_column": "axis-1",
+    "x_column": "axis-2"
+  },
+  "outputs": {
+    "directory": "../outputs",
+    "save_plots": true,
+    "plot_formats": [
+      "png"
+    ],
+    "plot_dpi": 200,
+    "save_tables": true,
+    "save_plot_csvs": true,
+    "save_colorized_tiffs": false,
+    "save_one_hot_tiffs": false
+  },
+  "plots": {
+    "feature_scatter": true,
+    "feature_histograms": true,
+    "feature_overlays": true,
+    "gated_counts": true,
+    "normalized_gated_counts": true,
+    "classified_by_dataset": true,
+    "classified_by_condition": true,
+    "normalized_classified_by_condition": true,
+    "normalized_classified_by_dataset": true,
+    "track_fragments": true,
+    "appearance_disappearance_ratio": true
+  },
+  "review": {
+    "directory": "../data/bia/annotations/manual_review",
+    "export_directory": "../outputs/review",
+    "sample_size": 50,
+    "random_seed": 42,
+    "max_frame": 480
+  }
+}

@@ -1,0 +1,52 @@
+repository	part	dataset	path	size_bytes	md5
+bia	images	CTRL1-EXP1	datasets/CTRL1-EXP1/CTRL1-EXP1_image.tif		
+bia	labels	CTRL1-EXP1	datasets/CTRL1-EXP1/CTRL1-EXP1_nuclei_labels.tif		
+bia	labels	CTRL1-EXP1	datasets/CTRL1-EXP1/CTRL1-EXP1_membrane_labels.tif		
+bia	predictions	CTRL1-EXP1	datasets/CTRL1-EXP1/CTRL1-EXP1_cnn_predictions.csv		
+bia	tracks	CTRL1-EXP1	datasets/CTRL1-EXP1/CTRL1-EXP1_trackmate_spots.csv		
+bia	images	MO1-EXP1	datasets/MO1-EXP1/MO1-EXP1_image.tif		
+bia	labels	MO1-EXP1	datasets/MO1-EXP1/MO1-EXP1_nuclei_labels.tif		
+bia	labels	MO1-EXP1	datasets/MO1-EXP1/MO1-EXP1_membrane_labels.tif		
+bia	predictions	MO1-EXP1	datasets/MO1-EXP1/MO1-EXP1_cnn_predictions.csv		
+bia	tracks	MO1-EXP1	datasets/MO1-EXP1/MO1-EXP1_trackmate_spots.csv		
+bia	images	MO2-EXP1	datasets/MO2-EXP1/MO2-EXP1_image.tif		
+bia	labels	MO2-EXP1	datasets/MO2-EXP1/MO2-EXP1_nuclei_labels.tif		
+bia	labels	MO2-EXP1	datasets/MO2-EXP1/MO2-EXP1_membrane_labels.tif		
+bia	predictions	MO2-EXP1	datasets/MO2-EXP1/MO2-EXP1_cnn_predictions.csv		
+bia	tracks	MO2-EXP1	datasets/MO2-EXP1/MO2-EXP1_trackmate_spots.csv		
+bia	images	CTRL1-EXP2	datasets/CTRL1-EXP2/CTRL1-EXP2_image.tif		
+bia	labels	CTRL1-EXP2	datasets/CTRL1-EXP2/CTRL1-EXP2_nuclei_labels.tif		
+bia	labels	CTRL1-EXP2	datasets/CTRL1-EXP2/CTRL1-EXP2_membrane_labels.tif		
+bia	predictions	CTRL1-EXP2	datasets/CTRL1-EXP2/CTRL1-EXP2_cnn_predictions.csv		
+bia	tracks	CTRL1-EXP2	datasets/CTRL1-EXP2/CTRL1-EXP2_trackmate_spots.csv		
+bia	images	CTRL2-EXP2	datasets/CTRL2-EXP2/CTRL2-EXP2_image.tif		
+bia	labels	CTRL2-EXP2	datasets/CTRL2-EXP2/CTRL2-EXP2_nuclei_labels.tif		
+bia	labels	CTRL2-EXP2	datasets/CTRL2-EXP2/CTRL2-EXP2_membrane_labels.tif		
+bia	predictions	CTRL2-EXP2	datasets/CTRL2-EXP2/CTRL2-EXP2_cnn_predictions.csv		
+bia	tracks	CTRL2-EXP2	datasets/CTRL2-EXP2/CTRL2-EXP2_trackmate_spots.csv		
+bia	images	MO1-EXP2	datasets/MO1-EXP2/MO1-EXP2_image.tif		
+bia	labels	MO1-EXP2	datasets/MO1-EXP2/MO1-EXP2_nuclei_labels.tif		
+bia	labels	MO1-EXP2	datasets/MO1-EXP2/MO1-EXP2_membrane_labels.tif		
+bia	predictions	MO1-EXP2	datasets/MO1-EXP2/MO1-EXP2_cnn_predictions.csv		
+bia	tracks	MO1-EXP2	datasets/MO1-EXP2/MO1-EXP2_trackmate_spots.csv		
+bia	annotations	CTRL1-EXP1	annotations/appearance_disappearance_ground_truth/CTRL1-EXP1_appearances.csv		
+bia	annotations	CTRL1-EXP1	annotations/appearance_disappearance_ground_truth/CTRL1-EXP1_disappearances.csv		
+bia	annotations	MO1-EXP1	annotations/appearance_disappearance_ground_truth/MO1-EXP1_appearances.csv		
+bia	annotations	MO1-EXP1	annotations/appearance_disappearance_ground_truth/MO1-EXP1_disappearances.csv		
+bia	annotations	CTRL1-EXP1	annotations/manual_review/CTRL1-EXP1_appearance_review.csv		
+bia	annotations	CTRL1-EXP1	annotations/manual_review/CTRL1-EXP1_appearance_review_labels.tif		
+bia	annotations	CTRL1-EXP1	annotations/manual_review/CTRL1-EXP1_disappearance_review.csv		
+bia	annotations	CTRL1-EXP1	annotations/manual_review/CTRL1-EXP1_disappearance_review_labels.tif		
+bia	annotations	MO1-EXP1	annotations/manual_review/MO1-EXP1_appearance_review.csv		
+bia	annotations	MO1-EXP1	annotations/manual_review/MO1-EXP1_appearance_review_labels.tif		
+bia	annotations	MO1-EXP1	annotations/manual_review/MO1-EXP1_disappearance_review.csv		
+bia	annotations	MO1-EXP1	annotations/manual_review/MO1-EXP1_disappearance_review_labels.tif		
+bia	readme		README.txt		
+zenodo	model		action_classifier.h5		
+zenodo	model		MODEL_CARD.md		
+zenodo	cellpose_models		cellpose_nuclei_spinningdisk		
+zenodo	cellpose_models		cellpose_membrane_spinningdisk		
+zenodo	cnn_test		cnn_test_patches.h5		
+zenodo	cnn_training		cnn_train_patches.h5		
+zenodo	cnn_training		cnn_val_patches.h5		
+zenodo	cnn_annotations		cnn_annotations.zip		

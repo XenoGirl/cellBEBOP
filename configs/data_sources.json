@@ -1,0 +1,14 @@
+{
+  "_documentation": "Where scripts/download_data.py fetches the files listed in data_manifest.tsv. Fill in the accession and record ID once the data are published.",
+  "bia": {
+    "accession": "S-BIADXXXX",
+    "base_url": null,
+    "_base_url": "Optional override. If null, the URL is built as https://ftp.ebi.ac.uk/biostudies/fire/S-BIAD/<last 3 digits>/<accession>/Files/",
+    "local_dir": "../data/bia"
+  },
+  "zenodo": {
+    "record": "XXXXXXX",
+    "_record": "Numeric Zenodo record ID, from https://zenodo.org/records/<record>",
+    "local_dir": "../data/zenodo"
+  }
+}

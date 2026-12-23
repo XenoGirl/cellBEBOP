@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below and this repository."
+title: "cellBEBOP"
+type: software
+license: GPL-3.0-only
+version: 0.1.0
+# TODO before release: fill in authors, repository URL, Zenodo DOI and release date.
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    affiliation: "[Affiliation]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/[user]/cellBEBOP"
+# doi: "10.5281/zenodo.XXXXXXX"
+# date-released: "YYYY-MM-DD"
+preferred-citation:
+  type: article
+  title: "[Paper title]"
+  authors:
+    - family-names: "[Family name]"
+      given-names: "[Given name]"
+  journal: "[Journal]"
+  year: 2026
+  # doi: "[Paper DOI]"
